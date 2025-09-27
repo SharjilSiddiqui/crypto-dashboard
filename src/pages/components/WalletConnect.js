@@ -36,7 +36,7 @@ export default function WalletConnect() {
         <button
           onClick={connectWallet}
           disabled={!hasMetaMask}
-          className={`px-4 py-2 rounded ${
+          className={`px-4 py-2 rounded cursor-pointer ${
             hasMetaMask
               ? "bg-blue-500 hover:bg-blue-600 text-white"
               : "bg-gray-400 text-gray-700 cursor-not-allowed"
